@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Free Image to Video Converter</title>
+    <script src="coi-serviceworker.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Image to Video</h1>
+        <p>High-Quality & 100% Private (Runs in your browser)</p>
+        <input type="file" id="imageInput" accept="image/*">
+        <button id="convertBtn">Create High-Quality MP4</button>
+        <div id="status"></div>
+        <video id="outputVideo" controls style="display:none;"></video>
+    </div>
+    <script src="https://unpkg.com/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
